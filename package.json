@@ -1,0 +1,40 @@
+{
+  "name": "cap-human-click",
+  "version": "1.0.0",
+  "description": "用真实 Chrome 的拟人点击通过 cap (format-2) 人机验证并拿回一次性令牌",
+  "main": "index.js",
+  "files": [
+    "index.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --check index.js && node --check example/login-flow.js && node example/login-flow.js --dry"
+  },
+  "keywords": [
+    "cap",
+    "cap.js",
+    "captcha",
+    "proof-of-work",
+    "puppeteer",
+    "automation",
+    "stealth",
+    "minecraft"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "rebrowser-puppeteer-core": "^25.16.0"
+  },
+  "license": "MIT",
+  "author": "chandou-code",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chandou-code/cap-human-click.git"
+  },
+  "bugs": {
+    "url": "https://github.com/chandou-code/cap-human-click/issues"
+  },
+  "homepage": "https://github.com/chandou-code/cap-human-click#readme"
+}
